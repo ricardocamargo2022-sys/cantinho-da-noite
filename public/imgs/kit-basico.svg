@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640" role="img" aria-label="Kit Básico com as 5 receitas de organizadores de parede em crochê">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EBD9C4"/><stop offset="1" stop-color="#D9A383"/></linearGradient>
-<pattern id="p" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="20" cy="20" r="12" fill="none" stroke="#B85C38" stroke-opacity=".12" stroke-width="2"/></pattern></defs>
-<rect width="640" height="640" fill="url(#g)"/><rect width="640" height="640" fill="url(#p)"/>
-<text x="50%" y="253.17499999999998" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#7E8F6E" letter-spacing="3">KIT-BASICO</text>
-<text x="50%" y="301.775" text-anchor="middle" font-family="Georgia,serif" font-size="27" fill="#4E3326">Kit Básico com as 5 receitas de</text>
-<text x="50%" y="338.22499999999997" text-anchor="middle" font-family="Georgia,serif" font-size="27" fill="#4E3326">organizadores de parede em crochê</text>
-</svg>

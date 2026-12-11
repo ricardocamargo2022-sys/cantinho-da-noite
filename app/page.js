@@ -339,10 +339,10 @@ export default function Home() {
               {/* KIT BÁSICO */}
               <article className="order-3 mt-12 w-full max-w-md rounded-3xl bg-white p-6 text-center shadow-md ring-1 ring-areia sm:p-8 md:order-1 md:mt-10">
                 <img
-                  src="/imgs/kit-basico.svg"
+                  src="/imgs/kit-completo.webp"
                   alt="Kit Básico com as 5 receitas de organizadores de parede em crochê"
-                  width={640}
-                  height={640}
+                  width={900}
+                  height={900}
                   loading="lazy"
                   className="w-full rounded-2xl"
                 />
