@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="533" viewBox="0 0 800 533" role="img" aria-label="Painel retangular de crochê com cinco bolsos pendurado em bastão de madeira sobre a escrivaninha">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F5EDE1"/><stop offset="1" stop-color="#EBD9C4"/></linearGradient>
+<pattern id="p" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="20" cy="20" r="12" fill="none" stroke="#B85C38" stroke-opacity=".12" stroke-width="2"/></pattern></defs>
+<rect width="800" height="533" fill="url(#g)"/><rect width="800" height="533" fill="url(#p)"/>
+<text x="50%" y="212.05" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="#7E8F6E" letter-spacing="3">MODELO6</text>
+<text x="50%" y="251.65" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#4E3326">Painel retangular de crochê com cinco bolsos pendurado em bastão</text>
+<text x="50%" y="281.35" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#4E3326">de madeira sobre a escrivaninha</text>
+</svg>

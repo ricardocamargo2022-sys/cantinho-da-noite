@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cru: #F5EDE1;
+  --color-creme: #FBF6EE;
+  --color-areia: #EBD9C4;
+  --color-areia-forte: #D9B99B;
+  --color-terracota: #B85C38;
+  --color-terracota-escuro: #934727;
+  --color-salvia: #7E8F6E;
+  --color-salvia-escuro: #6A7A5C;
+  --color-salvia-claro: #E2E8DA;
+  --color-cacau: #4E3326;
+  --font-serif: var(--font-lora), Georgia, serif;
+  --font-sans: var(--font-nunito), system-ui, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+body { background: var(--color-creme); color: var(--color-cacau); }
+
+details > summary { list-style: none; cursor: pointer; }
+details > summary::-webkit-details-marker { display: none; }
+details[open] .faq-icon { transform: rotate(45deg); }
+
+/* Esteira rolante: move para a direita em loop contínuo */
+@keyframes esteira-direita {
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0); }
+}
+.esteira-trilho {
+  animation: esteira-direita 50s linear infinite;
+  padding-right: 1rem; /* compensa o gap para o loop ficar sem emenda */
+}
+.esteira:hover .esteira-trilho { animation-play-state: paused; }
+.esteira {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
+}
+@media (prefers-reduced-motion: reduce) {
+  .esteira-trilho { animation-duration: 150s; }
+}
