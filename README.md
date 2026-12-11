@@ -34,7 +34,7 @@ Para trocar pelas imagens reais, substitua cada arquivo mantendo o nome e ajuste
 ## Links de checkout
 
 Definidos no topo de `app/page.js` (`CHECKOUT_BASICO` e `CHECKOUT_COMPLETO`).
-O link do Kit Completo ainda está a definir.
+Checkouts na Cakto: produto "Jardim em Crochê — Cantinho da Noite" (Kit Completo `qiny6gf`, Kit Básico `sceykke`).
 
 ## Deploy
 

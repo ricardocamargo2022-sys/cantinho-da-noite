@@ -1,6 +1,6 @@
 // Links de checkout
-const CHECKOUT_BASICO = "https://pay.wiapy.com/Zo2DZMuXMzT7";
-const CHECKOUT_COMPLETO = "#planos"; // TODO: link do Kit Completo ainda a definir
+const CHECKOUT_BASICO = "https://pay.cakto.com.br/sceykke";
+const CHECKOUT_COMPLETO = "https://pay.cakto.com.br/qiny6gf";
 
 const modelos = [
   "Organizador de crochê creme com bolso verde de dois compartimentos, preso na cabeceira de madeira da cama",
