@@ -3,16 +3,14 @@ const CHECKOUT_BASICO = "https://pay.wiapy.com/Zo2DZMuXMzT7";
 const CHECKOUT_COMPLETO = "#planos"; // TODO: link do Kit Completo ainda a definir
 
 const modelos = [
-  "Organizador de parede em crochê com arco-íris, bolsos para celular e óculos, pendurado na cabeceira da cama",
-  "Painel de crochê em tons de terracota e verde pendurado na parede ao lado de uma planta pendente",
-  "Organizador de crochê em arco com quatro bolsos para celular, óculos e carregador",
-  "Organizador de parede em formato de girassol com bolsos para utensílios de cozinha",
-  "Girassol de crochê com quatro bolsos guardando pincéis, lápis e tesoura no cantinho de artesanato",
-  "Painel retangular de crochê com cinco bolsos pendurado em bastão de madeira sobre a escrivaninha",
-  "Painel de crochê com bolsos pendurado na parede do quarto entre luzinhas e fotos",
-  "Organizador de crochê na entrada de casa guardando cartas, chaves e carteira",
-  "Arco-íris de crochê com franjas e bolso central pendurado acima do berço",
-  "Arco-íris de crochê com borlas e bolso para flores secas pendurado na sala",
+  "Organizador de crochê creme com bolso verde de dois compartimentos, preso na cabeceira de madeira da cama",
+  "Organizador de crochê creme com bolso terracota de três compartimentos, preso na cabeceira de madeira",
+  "Painel de crochê creme com bolso terracota e bolso mostarda, pendurado em bastão de madeira com alça verde",
+  "Painel de crochê creme com bolso verde e bolso rosa sobreposto, pendurado na parede em bastão de madeira",
+  "Organizador de crochê creme com bolsos azul-petróleo e rosa, amarrado com laços na cabeceira da cama",
+  "Painel de crochê creme com flor de girassol e bolso terracota de três compartimentos, pendurado na parede",
+  "Painel de crochê verde-sálvia com bolso creme de dois compartimentos, pendurado em bastão de madeira",
+  "Organizador de crochê creme com bolsos terracota, mostarda e verde, amarrado com laços na cabeceira da cama",
 ];
 
 const pessoas = [
@@ -132,7 +130,7 @@ function Check({ children }) {
 }
 
 // Esteira rolante para a direita; a lista é repetida para o loop não ter emenda
-function Esteira({ itens, prefixo, largura, altura, classeImg, copias = 2 }) {
+function Esteira({ itens, prefixo, largura, altura, classeImg, copias = 2, ext = "svg" }) {
   return (
     <div className="esteira mt-10 overflow-hidden">
       <div className="esteira-trilho flex w-max gap-4">
@@ -140,7 +138,7 @@ function Esteira({ itens, prefixo, largura, altura, classeImg, copias = 2 }) {
           itens.map((alt, i) => (
             <img
               key={`${copia}-${i}`}
-              src={`/imgs/${prefixo}${i + 1}.svg`}
+              src={`/imgs/${prefixo}${i + 1}.${ext}`}
               alt={alt}
               aria-hidden={copia > 0 ? true : undefined}
               width={largura}
@@ -205,7 +203,7 @@ export default function Home() {
           <Container>
             <Titulo>VEJA OS MODELOS DA COLEÇÃO CANTINHO DA NOITE</Titulo>
           </Container>
-          <Esteira itens={modelos} prefixo="modelo" largura={800} altura={533} classeImg="h-48 w-auto sm:h-64" />
+          <Esteira itens={modelos} prefixo="modelo" ext="webp" largura={640} altura={640} classeImg="h-48 w-48 sm:h-64 sm:w-64" />
           <Container>
             <p className="mt-10 text-center text-lg font-semibold">
               São 5 receitas completas, cada uma com uma peça inteira do primeiro ponto ao último botão.
