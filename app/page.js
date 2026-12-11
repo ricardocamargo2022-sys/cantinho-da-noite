@@ -305,7 +305,7 @@ export default function Home() {
                   className="flex flex-col items-center gap-5 rounded-3xl bg-white p-5 shadow-md ring-1 ring-areia sm:flex-row sm:items-stretch"
                 >
                   <img
-                    src={`/imgs/${b.img}.svg`}
+                    src={`/imgs/${b.img}.webp`}
                     alt={b.alt}
                     width={600}
                     height={848}
