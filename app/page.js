@@ -41,7 +41,7 @@ const paraQuem = [
 ];
 
 const entregaveis = [
-  "5 receitas completas de organizadores de parede em crochê",
+  "10 receitas completas de organizadores de parede em crochê",
   "Gráficos e explicação escrita carreira por carreira",
   "Lista de materiais e medidas de cada bolso",
   "Paletas de cores sugeridas para cada modelo",
@@ -81,7 +81,7 @@ const bonus = [
 ];
 
 const faq = [
-  ["O que é a Coleção Cantinho da Noite?", "É uma coleção digital com 5 receitas de organizadores de parede em crochê. Cada um tem bolsinhos pensados pra guardar celular, óculos, fones, carregador e outros itens do dia a dia."],
+  ["O que é a Coleção Cantinho da Noite?", "É uma coleção digital com 10 receitas de organizadores de parede em crochê. Cada um tem bolsinhos pensados pra guardar celular, óculos, fones, carregador e outros itens do dia a dia."],
   ["Preciso ter experiência em crochê?", "Não. As peças usam pontos básicos, e o Bônus 1 ensina cada um deles do zero. Se você nunca pegou numa agulha, comece pelo Cantinho Arco-Íris ou pelo Painel Varal de Bolsos."],
   ["As peças vêm prontas ou são físicas?", "Nem uma coisa nem outra. Você recebe as receitas em PDF, com gráfico e explicação escrita, pra fazer suas próprias peças em casa."],
   ["Que fio e agulha eu preciso?", "Cada receita traz a lista completa de materiais. Em geral, barbante ou fio de algodão mais grosso e agulha compatível, que você encontra em qualquer armarinho."],
@@ -171,7 +171,7 @@ export default function Home() {
             </h1>
             <img
               src="/imgs/kit-completo.webp"
-              alt="Coleção Cantinho da Noite com as 5 receitas de organizadores de parede em crochê e os quatro bônus"
+              alt="Coleção Cantinho da Noite com as 10 receitas de organizadores de parede em crochê e os quatro bônus"
               width={900}
               height={900}
               fetchPriority="high"
@@ -203,7 +203,7 @@ export default function Home() {
           <Esteira itens={modelos} prefixo="modelo" ext="webp" largura={640} altura={640} classeImg="h-48 w-48 sm:h-64 sm:w-64" />
           <Container>
             <p className="mt-10 text-center text-lg font-semibold">
-              São 5 receitas completas, cada uma com uma peça inteira do primeiro ponto ao último botão.
+              São 10 receitas completas, cada uma com uma peça inteira do primeiro ponto ao último botão.
             </p>
           </Container>
         </section>
@@ -340,14 +340,14 @@ export default function Home() {
               <article className="order-3 mt-12 w-full max-w-md rounded-3xl bg-white p-6 text-center shadow-md ring-1 ring-areia sm:p-8 md:order-1 md:mt-10">
                 <img
                   src="/imgs/kit-completo.webp"
-                  alt="Kit Básico com as 5 receitas de organizadores de parede em crochê"
+                  alt="Kit Básico com as 10 receitas de organizadores de parede em crochê"
                   width={900}
                   height={900}
                   loading="lazy"
                   className="w-full rounded-2xl"
                 />
                 <ul className="mt-6 grid gap-3 text-left">
-                  <Check>5 receitas de organizadores em crochê</Check>
+                  <Check>10 receitas de organizadores em crochê</Check>
                   <Check>Gráficos + explicação escrita</Check>
                   <Check>Material organizado + Acesso imediato</Check>
                   <li className="flex items-start gap-3 text-cacau/60">
@@ -381,7 +381,7 @@ export default function Home() {
                   loading="lazy"
                   className="mt-2 w-full rounded-2xl"
                 />
-                <p className="mt-6 rounded-xl bg-areia/70 px-3 py-2 font-bold">⚡ 5 receitas + cartela de paletas + 4 bônus</p>
+                <p className="mt-6 rounded-xl bg-areia/70 px-3 py-2 font-bold">⚡ 10 receitas + cartela de paletas + 4 bônus</p>
                 <ul className="mt-6 grid gap-3 text-left">
                   <Check>Todos os modelos da coleção</Check>
                   <Check>Material organizado + Acesso imediato</Check>

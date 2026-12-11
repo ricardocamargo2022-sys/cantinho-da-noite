@@ -12,7 +12,7 @@ const UTMIFY_PIXEL_ID = "6b1b581ad0d1fc551cf07c6e";
 export const metadata = {
   title: "Cantinho da Noite — Organizadores de Cabeceira em Crochê",
   description:
-    "Crie organizadores de cabeceira de crochê, mesmo sem nunca ter tocado em uma agulha. 5 receitas completas + 4 bônus exclusivos.",
+    "Crie organizadores de cabeceira de crochê, mesmo sem nunca ter tocado em uma agulha. 10 receitas completas + 4 bônus exclusivos.",
 };
 
 export default function RootLayout({ children }) {
