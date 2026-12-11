@@ -27,7 +27,7 @@ Para trocar pelas imagens reais, substitua cada arquivo mantendo o nome e ajuste
 |---|---|
 | `kit-completo.webp` (mockup real, 900×900) | Hero, seção oferta e card Kit Completo |
 | `modelo1.webp` … `modelo8.webp` (fotos reais, 640×640) | Esteira "Veja os modelos" |
-| `pessoa1` … `pessoa10` | Esteira "A experiência de quem já fez" |
+| `pessoa1.webp` … `pessoa7.webp` (fotos reais, 640×640) | Esteira "A experiência de quem já fez" |
 | `bonus1.webp` … `bonus4.webp` (capas reais, 600×848) | Capas dos bônus |
 | `kit-basico` | Card Kit Básico |
 | `garantia-15-dias` | Selo de garantia |

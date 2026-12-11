@@ -14,16 +14,13 @@ const modelos = [
 ];
 
 const pessoas = [
-  "Mulher sorrindo segurando o organizador de crochê que acabou de terminar, no quarto",
-  "Mulher ajustando as franjas de um painel de crochê em arco-íris perto da janela",
-  "Duas mulheres crochetando juntas na varanda, com o painel de bolsos pendurado na parede",
-  "Mulher guardando o celular no bolso do organizador pendurado na cabeceira, à luz do abajur",
-  "Artesã crochetando um girassol na mesa da cozinha, com o organizador pronto na parede",
-  "Mulher crochetando um bolso sentada no tapete do quarto, ao lado do painel em arco-íris",
-  "Mãos crochetando um arco-íris sobre a mesa, entre novelos, botões e uma xícara de café",
-  "Mulher crochetando o painel de bolsos na poltrona da sala, no fim da tarde",
-  "Mulher pendurando o organizador de crochê na parede acima da cabeceira da cama",
-  "Mulher crochetando o painel no sofá, com um cesto de novelos ao lado",
+  "Senhora de óculos sorrindo enquanto costura um bolso rosa no organizador de crochê verde e creme, sobre a mesa do quarto",
+  "Mulher sorrindo segurando o organizador de crochê creme com bolsos verde e rosa que acabou de terminar",
+  "Senhora sorrindo segurando o painel de crochê com flor e bolsos terracota e verde pendurado em bastão de madeira",
+  "Mulher crochetando sentada no chão do quarto, com o organizador de bolsos amarrado na cabeceira da cama",
+  "Mulher crochetando no quarto ao lado do painel de crochê com flor e bolsos guardando livro, óculos e celular",
+  "Mulher guardando o celular no organizador de crochê com flores amarrado na cabeceira da cama",
+  "Senhora sorrindo segurando o organizador de crochê creme com girassol e três bolsos terracota",
 ];
 
 const passos = [
@@ -219,7 +216,7 @@ export default function Home() {
               Este material pega na sua mão até você criar a sua primeira peça de loja de decoração.
             </p>
           </Container>
-          <Esteira itens={pessoas} prefixo="pessoa" largura={600} altura={600} classeImg="h-48 w-48 ring-4 ring-white sm:h-64 sm:w-64" />
+          <Esteira itens={pessoas} prefixo="pessoa" ext="webp" largura={640} altura={640} classeImg="h-48 w-48 ring-4 ring-white sm:h-64 sm:w-64" />
           <Container className="flex flex-col items-center">
             <Botao href="#planos" className="mt-12">QUERO OS MODELOS AGORA</Botao>
           </Container>
