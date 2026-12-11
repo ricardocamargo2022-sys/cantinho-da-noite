@@ -30,7 +30,7 @@ Para trocar pelas imagens reais, substitua cada arquivo mantendo o nome e ajuste
 | `pessoa1.webp` … `pessoa7.webp` (fotos reais, 640×640) | Esteira "A experiência de quem já fez" |
 | `bonus1.webp` … `bonus4.webp` (capas reais, 600×848) | Capas dos bônus |
 | `kit-basico` | Card Kit Básico |
-| `garantia-15-dias` | Selo de garantia |
+| `garantia-15-dias.webp` (selo real, fundo transparente) | Selo de garantia |
 
 ## Links de checkout
 

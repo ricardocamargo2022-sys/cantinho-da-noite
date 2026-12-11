@@ -412,7 +412,7 @@ export default function Home() {
           <Container>
             <div className="mx-auto flex max-w-3xl flex-col items-center gap-8 rounded-3xl bg-salvia-claro/70 p-8 text-center sm:flex-row sm:text-left">
               <img
-                src="/imgs/garantia-15-dias.svg"
+                src="/imgs/garantia-15-dias.webp"
                 alt="Selo de garantia incondicional de 15 dias"
                 width={400}
                 height={400}
