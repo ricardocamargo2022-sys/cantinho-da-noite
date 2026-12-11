@@ -175,10 +175,11 @@ export default function Home() {
               Crie organizadores de cabeceira de crochê, mesmo sem nunca ter tocado em uma agulha
             </h1>
             <img
-              src="/imgs/kit-completo.svg"
+              src="/imgs/kit-completo.webp"
               alt="Coleção Cantinho da Noite com as 5 receitas de organizadores de parede em crochê e os quatro bônus"
-              width={1000}
-              height={1000}
+              width={900}
+              height={900}
+              fetchPriority="high"
               className="mt-8 w-full max-w-2xl rounded-3xl shadow-[0_20px_50px_-20px_rgba(78,51,38,0.45)]"
             />
             <p className="mt-8 max-w-2xl text-lg leading-relaxed sm:text-xl">
@@ -274,10 +275,10 @@ export default function Home() {
             <Titulo>TUDO O QUE VOCÊ VAI RECEBER</Titulo>
             <p className="mt-3 text-sm font-bold tracking-wider text-salvia-escuro">ACESSO IMEDIATO</p>
             <img
-              src="/imgs/kit-completo.svg"
+              src="/imgs/kit-completo.webp"
               alt="Coleção Cantinho da Noite completa com os quatro bônus"
-              width={1000}
-              height={1000}
+              width={900}
+              height={900}
               loading="lazy"
               className="mt-8 w-full max-w-xl rounded-3xl shadow-[0_20px_50px_-20px_rgba(78,51,38,0.45)]"
             />
@@ -378,10 +379,10 @@ export default function Home() {
                   ⚡ MAIS VENDIDO
                 </span>
                 <img
-                  src="/imgs/kit-completo.svg"
+                  src="/imgs/kit-completo.webp"
                   alt="Kit Completo da coleção Cantinho da Noite com os quatro bônus"
-                  width={1000}
-                  height={1000}
+                  width={900}
+                  height={900}
                   loading="lazy"
                   className="mt-2 w-full rounded-2xl"
                 />
